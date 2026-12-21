@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: Suit_menu
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 11400000, guid: 5c79fa63417fd364e8d08c043b13b933, type: 2}
+  controls:
+  - name: shirt
+    icon: {fileID: 2800000, guid: a0f9fe224e8d1574ab5d536ee8db3913, type: 3}
+    type: 102
+    parameter:
+      name: Cloth_top
+    value: 11
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: shirt_short
+    icon: {fileID: 2800000, guid: 10d240c9b2f2d6b4fbc9fea21d37f3b2, type: 3}
+    type: 102
+    parameter:
+      name: Cloth_top
+    value: 12
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: vest
+    icon: {fileID: 2800000, guid: e01c92acc3a4fc2488b12ccc0d8c52ea, type: 3}
+    type: 102
+    parameter:
+      name: Cloth_suit_vest
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: jacket
+    icon: {fileID: 2800000, guid: ad202095cb9c2b24a80cfd965ef6f3e5, type: 3}
+    type: 102
+    parameter:
+      name: Cloth_top_add
+    value: 3
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: jacket_short
+    icon: {fileID: 2800000, guid: ea59011b7bf62fd41a27fcb5794487c2, type: 3}
+    type: 102
+    parameter:
+      name: Cloth_top_add
+    value: 4
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: pants
+    icon: {fileID: 2800000, guid: fe213af5483397f40bf4a1decf587fd4, type: 3}
+    type: 102
+    parameter:
+      name: Cloth_bottom
+    value: 11
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Suit_tight
+    icon: {fileID: 2800000, guid: 3cf574f22c0f7814bba2765abde87eea, type: 3}
+    type: 102
+    parameter:
+      name: Cloth_suit_tight
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

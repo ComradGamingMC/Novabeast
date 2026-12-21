@@ -1,0 +1,278 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6581177377244587457
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5920495075537145928}
+  - component: {fileID: 6683032815055892116}
+  - component: {fileID: 1455305255310253232}
+  m_Layer: 0
+  m_Name: 4Paws_toogle_autocam_go
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5920495075537145928
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6581177377244587457}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8309610256483188847}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6683032815055892116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6581177377244587457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1338.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 8952395454830870531
+  references:
+    version: 2
+    RefIds:
+    - rid: 8952395454830870531
+      type: {class: FullController, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 4
+        controllers:
+        - controller:
+            version: 1
+            fileID: 0
+            guid: 
+            id: 39dfe8329b56040479b54c87ece4d9c3|Assets/4Paws/Templates(do not modify)/4Paws_full_base_controller.controller
+            objRef: {fileID: 9100000, guid: 39dfe8329b56040479b54c87ece4d9c3, type: 2}
+          type: 0
+        - controller:
+            version: 1
+            fileID: 0
+            guid: 
+            id: 764e95cff8f37a2409fb94280cd2c8df|Assets/4Paws/Templates(do not modify)/4Paws_action_layer.controller
+            objRef: {fileID: 9100000, guid: 764e95cff8f37a2409fb94280cd2c8df, type: 2}
+          type: 4
+        menus: []
+        prms: []
+        smoothedPrms: []
+        globalParams:
+        - 4Paws
+        allNonsyncedAreGlobal: 0
+        ignoreSaved: 0
+        toggleParam: 
+        rootObjOverride: {fileID: 0}
+        rootBindingsApplyToAvatar: 0
+        rewriteBindings: []
+        allowMissingAssets: 0
+        injectSpsDepthParam: 
+        injectSpsVelocityParam: 
+        controller:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        menu:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        parameters:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        submenu: 
+        removePrefixes: []
+        addPrefix: 
+        useSecurityForToggle: 0
+--- !u!114 &1455305255310253232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6581177377244587457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1338.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 7293352128113803264
+  references:
+    version: 2
+    RefIds:
+    - rid: 7293352128113803264
+      type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 3
+        name: 4Paws/4paws mode
+        state:
+          actions:
+          - rid: 7293352128113803265
+        saved: 0
+        slider: 0
+        sliderInactiveAtZero: 0
+        securityEnabled: 0
+        defaultOn: 0
+        includeInRest: 0
+        exclusiveOffState: 0
+        enableExclusiveTag: 0
+        exclusiveTag: 
+        resetPhysbones: []
+        hasExitTime: 0
+        enableIcon: 1
+        icon:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 3c140221a87c2564ab3efdf6482f548f|Assets/4Paws/Icon/4Paws_Loco_Icon.png
+          objRef: {fileID: 2800000, guid: 3c140221a87c2564ab3efdf6482f548f, type: 3}
+        enableDriveGlobalParam: 1
+        driveGlobalParam: Go/4Paws
+        separateLocal: 0
+        localState:
+          actions: []
+        hasTransition: 0
+        transitionStateIn:
+          actions: []
+        transitionStateOut:
+          actions: []
+        transitionTimeIn: 0
+        transitionTimeOut: 0
+        localTransitionStateIn:
+          actions: []
+        localTransitionStateOut:
+          actions: []
+        localTransitionTimeIn: 0
+        localTransitionTimeOut: 0
+        simpleOutTransition: 1
+        defaultSliderValue: 0
+        useGlobalParam: 1
+        globalParam: 4Paws
+        holdButton: 0
+        invertRestLogic: 0
+        expandIntoTransition: 1
+    - rid: 7293352128113803265
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 2696561502952128410}
+        mode: 0
+--- !u!1001 &1715149999514963118
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5920495075537145928}
+    m_Modifications:
+    - target: {fileID: 3648324373903684404, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_Name
+      value: 4Paws_camera
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f4a0cf1ed45ea514d9b0263c947fa763, type: 3}
+--- !u!1 &2696561502952128410 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3648324373903684404, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+    type: 3}
+  m_PrefabInstance: {fileID: 1715149999514963118}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8309610256483188847 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7249886477042470081, guid: f4a0cf1ed45ea514d9b0263c947fa763,
+    type: 3}
+  m_PrefabInstance: {fileID: 1715149999514963118}
+  m_PrefabAsset: {fileID: 0}

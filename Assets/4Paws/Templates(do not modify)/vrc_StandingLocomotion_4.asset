@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!206 &20600000
+BlendTree:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: vrc_StandingLocomotion_4
+  m_Childs:
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 04327ce504615b04aaff97657dfb657c, type: 2}
+    m_Threshold: 0
+    m_Position: {x: 0, y: 3.8}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 39dd5cdc0600a9f4c954f0509fbfcf62, type: 2}
+    m_Threshold: 0.05263158
+    m_Position: {x: 0, y: 3}
+    m_TimeScale: 1.7
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 39dd5cdc0600a9f4c954f0509fbfcf62, type: 2}
+    m_Threshold: 0.10526316
+    m_Position: {x: 0, y: 1.5}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 5d48e74893c03ca4b90e20cb42d6fb0e, type: 2}
+    m_Threshold: 0.15789473
+    m_Position: {x: 0, y: 0}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 39dd5cdc0600a9f4c954f0509fbfcf62, type: 2}
+    m_Threshold: 0.21052632
+    m_Position: {x: 0, y: -1.5}
+    m_TimeScale: -1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 39dd5cdc0600a9f4c954f0509fbfcf62, type: 2}
+    m_Threshold: 0.2631579
+    m_Position: {x: 0, y: -2.1}
+    m_TimeScale: -1.7
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: da6e73f3905efd54682bd814f34b050d, type: 2}
+    m_Threshold: 0.31578946
+    m_Position: {x: -2.9, y: 0}
+    m_TimeScale: 1.7
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: da6e73f3905efd54682bd814f34b050d, type: 2}
+    m_Threshold: 0.36842105
+    m_Position: {x: -1.5, y: 0}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 3e7e179a5eaf469408cdc275bcc5e395, type: 2}
+    m_Threshold: 0.42105263
+    m_Position: {x: 1.5, y: 0}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 3e7e179a5eaf469408cdc275bcc5e395, type: 2}
+    m_Threshold: 0.47368422
+    m_Position: {x: 2.9, y: 0}
+    m_TimeScale: 1.7
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: a5bc6d8c87b5dde4e99420ab710521b7, type: 2}
+    m_Threshold: 0.5263158
+    m_Position: {x: -1, y: -1}
+    m_TimeScale: -1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 3e185da17f8bbaf4ca9a5f17218c927b, type: 2}
+    m_Threshold: 0.57894737
+    m_Position: {x: 1, y: -1}
+    m_TimeScale: -1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 3e185da17f8bbaf4ca9a5f17218c927b, type: 2}
+    m_Threshold: 0.6315789
+    m_Position: {x: -1, y: 1}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: a5bc6d8c87b5dde4e99420ab710521b7, type: 2}
+    m_Threshold: 0.68421054
+    m_Position: {x: 1, y: 1}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 3e185da17f8bbaf4ca9a5f17218c927b, type: 2}
+    m_Threshold: 0.7368421
+    m_Position: {x: -2, y: 2}
+    m_TimeScale: 1.7
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: a5bc6d8c87b5dde4e99420ab710521b7, type: 2}
+    m_Threshold: 0.7894737
+    m_Position: {x: 2, y: 2}
+    m_TimeScale: 1.7
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: a5bc6d8c87b5dde4e99420ab710521b7, type: 2}
+    m_Threshold: 0.84210527
+    m_Position: {x: -1.5, y: -1.5}
+    m_TimeScale: -1.7
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 3e185da17f8bbaf4ca9a5f17218c927b, type: 2}
+    m_Threshold: 0.8947368
+    m_Position: {x: 1.5, y: -1.5}
+    m_TimeScale: -1.7
+    m_CycleOffset: 0
+    m_DirectBlendParameter: MovementZ
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 3e185da17f8bbaf4ca9a5f17218c927b, type: 2}
+    m_Threshold: 0.94736844
+    m_Position: {x: -2.6, y: 2.6}
+    m_TimeScale: 2
+    m_CycleOffset: 0
+    m_DirectBlendParameter: VelocityX
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: a5bc6d8c87b5dde4e99420ab710521b7, type: 2}
+    m_Threshold: 1
+    m_Position: {x: 2.6, y: 2.6}
+    m_TimeScale: 2
+    m_CycleOffset: 0
+    m_DirectBlendParameter: VelocityX
+    m_Mirror: 0
+  m_BlendParameter: VelocityX
+  m_BlendParameterY: VelocityZ
+  m_MinThreshold: 0
+  m_MaxThreshold: 1
+  m_UseAutomaticThresholds: 1
+  m_NormalizedBlendValues: 0
+  m_BlendType: 2

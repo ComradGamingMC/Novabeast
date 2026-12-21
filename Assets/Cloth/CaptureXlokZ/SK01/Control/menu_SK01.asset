@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: menu_SK01
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 11400000, guid: b6aac7dc3e39a02468786e813d36ffcf, type: 2}
+  controls:
+  - name: SK01
+    icon: {fileID: 2800000, guid: 160fbb3a1b13f374a992a1e01bcbf830, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 0
+    style: 0
+    subMenu: {fileID: 11400000, guid: 1434736cf9dc1b942875fb2716acae84, type: 2}
+    subParameters: []
+    labels: []

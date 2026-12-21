@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: DLC Emotes 33-40
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 11400000, guid: d2f46590f646ee2469e390389ac0809f, type: 2}
+  controls:
+  - name: Laggy bear
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: SyncDances
+    value: 136
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Laggy bear ALT
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: SyncDances
+    value: 143
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Stay in character!
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: SyncDances
+    value: 137
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Get lucky
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: SyncDances
+    value: 138
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Dih dih hoppin
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: SyncDances
+    value: 139
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Assumptions
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: SyncDances
+    value: 140
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: OmniMan
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: SyncDances
+    value: 141
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Doppel
+    icon: {fileID: 0}
+    type: 102
+    parameter:
+      name: SyncDances
+    value: 144
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

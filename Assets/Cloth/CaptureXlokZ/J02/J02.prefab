@@ -1,0 +1,443 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3725714057290449736
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3981926570962540062, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: bc67bd23e7e66954b9facf19c552ef08, type: 2}
+    - target: {fileID: -3015252273492773769, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: bc67bd23e7e66954b9facf19c552ef08, type: 2}
+    - target: {fileID: -3015252273492773769, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_BlendShapeWeights.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_Name
+      value: J02
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4671238850123234211}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1557858290950296653}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5072585402213748352}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5677162101603745394}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2172404697403654036}
+    - targetCorrespondingSourceObject: {fileID: 2942877684909544123, guid: 6b7b60b226af9b64dba98c44f803994d,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8181391522045384970}
+  m_SourcePrefab: {fileID: 100100000, guid: 6b7b60b226af9b64dba98c44f803994d, type: 3}
+--- !u!1 &1973516287939121651 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2942877684909544123, guid: 6b7b60b226af9b64dba98c44f803994d,
+    type: 3}
+  m_PrefabInstance: {fileID: 3725714057290449736}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8181391522045384970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1973516287939121651}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1557.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 6190982788306436345
+  references:
+    version: 2
+    RefIds:
+    - rid: 6190982788306436345
+      type: {class: BlendShapeLink, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 1
+        objs: []
+        linkSkins:
+        - renderer: {fileID: 8865687519198227114}
+        baseObj: Mesh_J02
+        includeAll: 1
+        exactMatch: 0
+        excludes: []
+        includes: []
+--- !u!1 &4572575169577958937 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 6b7b60b226af9b64dba98c44f803994d,
+    type: 3}
+  m_PrefabInstance: {fileID: 3725714057290449736}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4671238850123234211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4572575169577958937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1557.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 8459033678735999043
+  references:
+    version: 2
+    RefIds:
+    - rid: 8459033678735999043
+      type: {class: ArmatureLink, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 7
+        propBone: {fileID: 6499210406186798917}
+        linkTo:
+        - useBone: 1
+          bone: 0
+          useObj: 0
+          obj: {fileID: 0}
+          offset: 
+        removeBoneSuffix: 
+        removeParentConstraints: 1
+        forceMergedName: 
+        forceOneWorldScale: 0
+        recursive: 1
+        alignPosition: 1
+        alignRotation: 0
+        alignScale: 0
+        autoScaleFactor: 1
+        scalingFactorPowersOf10Only: 1
+        skinRewriteScalingFactor: 1
+        useOptimizedUpload: 0
+        useBoneMerging: 0
+        keepBoneOffsets: 0
+        physbonesOnAvatarBones: 0
+        boneOnAvatar: 0
+        bonePathOnAvatar: 
+        fallbackBones: 
+        keepBoneOffsets2: 0
+        linkMode: 4
+--- !u!114 &1557858290950296653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4572575169577958937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1557.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 7428040514564260071
+  references:
+    version: 2
+    RefIds:
+    - rid: 7428040514564260071
+      type: {class: FullController, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 4
+        controllers:
+        - controller:
+            version: 1
+            fileID: 0
+            guid: 
+            id: d87bfe99ea6d28a4da43658f48f84ca8|Assets/Cloth/CaptureXlokZ/J02/Control/FX_J02.controller
+            objRef: {fileID: 9100000, guid: d87bfe99ea6d28a4da43658f48f84ca8, type: 2}
+          type: 5
+        menus:
+        - menu:
+            version: 1
+            fileID: 0
+            guid: 
+            id: f40ef7f4b929eb741b01d6040d3d3cf2|Assets/Cloth/CaptureXlokZ/J02/Control/menu_J02.asset
+            objRef: {fileID: 11400000, guid: f40ef7f4b929eb741b01d6040d3d3cf2, type: 2}
+          prefix: Clothes and Accessories/Top/J02
+        prms:
+        - parameters:
+            version: 1
+            fileID: 0
+            guid: 
+            id: 2a93f781c2da27b49acdd3b8a33fefc6|Assets/Cloth/CaptureXlokZ/J02/Control/Param_J02.asset
+            objRef: {fileID: 11400000, guid: 2a93f781c2da27b49acdd3b8a33fefc6, type: 2}
+        smoothedPrms: []
+        globalParams:
+        - Cloth_top
+        - Cloth_top_add
+        - Cloth_emission
+        - Cloth_AudioLink
+        - Cloth_Hue
+        - Breasts
+        - J02_close
+        ignoreSaved: 0
+        toggleParam: 
+        rootObjOverride: {fileID: 0}
+        rootBindingsApplyToAvatar: 0
+        overwriteLocomotion: 1
+        rewriteBindings:
+        - from: J02
+          to: 
+          delete: 0
+        allowMissingAssets: 0
+        injectParams: []
+        faceTrackingMeshes: []
+        faceTrackingBlendshapeSets: []
+        faceTrackingParameterBehaviors: []
+        visemeDampenMode: 0
+        visemeDampenAmount: 1
+        disableAvatarDescriptorEyeBoneRotation: 0
+        injectSpsDepthParam: 
+        injectSpsVelocityParam: 
+        allNonsyncedAreGlobal: 0
+        controller:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        menu:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        parameters:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        submenu: 
+        removePrefixes: []
+        addPrefix: 
+        useSecurityForToggle: 0
+--- !u!114 &5072585402213748352
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4572575169577958937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1557.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 300889347830055012
+  references:
+    version: 2
+    RefIds:
+    - rid: 300889347830055012
+      type: {class: ApplyDuringUpload, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 0
+        action:
+          actions:
+          - rid: 300889347830055019
+    - rid: 300889347830055019
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 4572575169577958937}
+        mode: 1
+--- !u!114 &5677162101603745394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4572575169577958937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1557.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 300889352983806623
+  references:
+    version: 2
+    RefIds:
+    - rid: 300889352983806623
+      type: {class: BlendShapeLink, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 1
+        objs: []
+        linkSkins:
+        - renderer: {fileID: 7319415072050919231}
+        baseObj: Body
+        includeAll: 1
+        exactMatch: 0
+        excludes: []
+        includes: []
+--- !u!114 &2172404697403654036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4572575169577958937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1557.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 6190982855038599505
+  references:
+    version: 2
+    RefIds:
+    - rid: 6190982855038599505
+      type: {class: SetIcon, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 1
+        path: Clothes and Accessories/Top/J02
+        icon:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 6d5e94bb98d58f240ba070d242213b08|Assets/Cloth/CaptureXlokZ/icon/J02.png
+          objRef: {fileID: 2800000, guid: 6d5e94bb98d58f240ba070d242213b08, type: 3}
+--- !u!1 &6499210406186798917 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1619694581346776051, guid: 6b7b60b226af9b64dba98c44f803994d,
+    type: 3}
+  m_PrefabInstance: {fileID: 3725714057290449736}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &7319415072050919231 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -3015252273492773769, guid: 6b7b60b226af9b64dba98c44f803994d,
+    type: 3}
+  m_PrefabInstance: {fileID: 3725714057290449736}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &8865687519198227114 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -3981926570962540062, guid: 6b7b60b226af9b64dba98c44f803994d,
+    type: 3}
+  m_PrefabInstance: {fileID: 3725714057290449736}
+  m_PrefabAsset: {fileID: 0}

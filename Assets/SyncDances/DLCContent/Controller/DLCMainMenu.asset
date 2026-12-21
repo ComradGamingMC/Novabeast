@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: DLCMainMenu
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 11400000, guid: d2f46590f646ee2469e390389ac0809f, type: 2}
+  controls:
+  - name: DLC Emotes 1-8
+    icon: {fileID: 2800000, guid: 781fd8b062d75c441bf3a6f53f3eeaae, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 8bc671be8c73a2d4e92cc4d6075c6407, type: 2}
+    subParameters: []
+    labels: []
+  - name: DLC Emotes 9-16
+    icon: {fileID: 2800000, guid: 7bef441c2af6a7141be40ae29d055c87, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: d98072eadec75b743b14c9ab630d72eb, type: 2}
+    subParameters: []
+    labels: []
+  - name: DLC Emotes 17-24
+    icon: {fileID: 2800000, guid: 9cbf59f3cb8ec7f4ba9d35e17537ca45, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 2d6e33aacefab804491c879999c656cd, type: 2}
+    subParameters: []
+    labels: []
+  - name: DLC Emotes 25-32
+    icon: {fileID: 2800000, guid: e71a2ff617e9a8c42ab27053bf066d76, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 6c1399f77a869454fba8a78453eb8754, type: 2}
+    subParameters: []
+    labels: []
+  - name: DLC Emotes 33-40
+    icon: {fileID: 2800000, guid: 2cd275548fdac7b49887a293e7e75460, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: cceb7965f07dc5444aad7e0fe5a91fd9, type: 2}
+    subParameters: []
+    labels: []
+  - name: DLC Walks 1-5
+    icon: {fileID: 2800000, guid: 46cb93ca2803cfe4ca28e389a26d2760, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: a94ed0e1b64602e43b8b2bcf5e046113, type: 2}
+    subParameters: []
+    labels: []

@@ -1,0 +1,29 @@
+Version 1.3.2 (Bugfix Release) (30-08-2024)
+==========================
+- Fixed default Tail position.
+- Fixed Ears/Tail/Toes controls not being saved.
+
+Version 1.3.1 (Bugfix Release) (25-08-2024)
+==========================
+- Fixed incorrect parameter setting for FluffSquish causing it too glitch when looking up/down/left/right.
+
+Version 1.3.0 (Stable Release) (20-06-2024)
+==========================
+- Added FX Parameter for disabling Gestures (Can be used from another prefab/asset "GestureDisabled")
+- Removed unused HideEars Parameter.
+- Redid Control 1 Layer (There now seperate layers)
+- Redid Hide Elements (There now seperate layers)
+
+Version 1.2.0 (24-03-2024)
+==========================
+- Added VRCFury prefab.
+- Added credits to menu.
+- Added new icons.
+- New versioning system.
+- Improved README.
+
+Changelog (v1.1):
+- Redid Ears, Tail & Toes Puppet reducing Sync Memory to 65/256 from 89/256 previously
+
+Changelog (v1):
+- Initial Release

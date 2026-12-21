@@ -1,0 +1,292 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5309901779357851492
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_Name
+      value: P03
+      objectReference: {fileID: 0}
+    - target: {fileID: 9210903458689082031, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 0395def9223e64f46bde999a967f5ba9, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7376027296952467143}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8697788380028171343}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 53600464711a9024eb92718f4b0c5929,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7064292401145539458}
+  m_SourcePrefab: {fileID: 100100000, guid: 53600464711a9024eb92718f4b0c5929, type: 3}
+--- !u!1 &5004033930422903349 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 53600464711a9024eb92718f4b0c5929,
+    type: 3}
+  m_PrefabInstance: {fileID: 5309901779357851492}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7376027296952467143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5004033930422903349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1557.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 6190982854742377316
+  references:
+    version: 2
+    RefIds:
+    - rid: 6190982854742377316
+      type: {class: ArmatureLink, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 7
+        propBone: {fileID: 9036698658793201922}
+        linkTo:
+        - useBone: 1
+          bone: 0
+          useObj: 0
+          obj: {fileID: 0}
+          offset: 
+        removeBoneSuffix: 
+        removeParentConstraints: 1
+        forceMergedName: 
+        forceOneWorldScale: 0
+        recursive: 1
+        alignPosition: 1
+        alignRotation: 0
+        alignScale: 0
+        autoScaleFactor: 1
+        scalingFactorPowersOf10Only: 1
+        skinRewriteScalingFactor: 1
+        useOptimizedUpload: 0
+        useBoneMerging: 0
+        keepBoneOffsets: 0
+        physbonesOnAvatarBones: 0
+        boneOnAvatar: 0
+        bonePathOnAvatar: 
+        fallbackBones: 
+        keepBoneOffsets2: 0
+        linkMode: 4
+--- !u!114 &8697788380028171343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5004033930422903349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1557.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 7428040514564260071
+  references:
+    version: 2
+    RefIds:
+    - rid: 7428040514564260071
+      type: {class: FullController, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 4
+        controllers:
+        - controller:
+            version: 1
+            fileID: 0
+            guid: 
+            id: d16c1ffea31175b4da2d3d3f99ed8dee|Assets/Cloth/CaptureXlokZ/P03/Control/FX_P03.controller
+            objRef: {fileID: 9100000, guid: d16c1ffea31175b4da2d3d3f99ed8dee, type: 2}
+          type: 5
+        menus:
+        - menu:
+            version: 1
+            fileID: 0
+            guid: 
+            id: d5afc46cb7b58de46b815984e7a993b5|Assets/Cloth/CaptureXlokZ/P03/Control/menu_P03.asset
+            objRef: {fileID: 11400000, guid: d5afc46cb7b58de46b815984e7a993b5, type: 2}
+          prefix: Clothes and Accessories/Bottom
+        prms:
+        - parameters:
+            version: 1
+            fileID: 0
+            guid: 
+            id: 593bec79697399346a73d6a38c01efee|Assets/Cloth/CaptureXlokZ/P03/Control/Param_P03.asset
+            objRef: {fileID: 11400000, guid: 593bec79697399346a73d6a38c01efee, type: 2}
+        smoothedPrms: []
+        globalParams:
+        - Cloth_bottom
+        - Cloth_emission
+        - Cloth_AudioLink
+        - Cloth_Hue
+        - S_SK02
+        ignoreSaved: 0
+        toggleParam: 
+        rootObjOverride: {fileID: 0}
+        rootBindingsApplyToAvatar: 0
+        overwriteLocomotion: 1
+        rewriteBindings:
+        - from: P03
+          to: 
+          delete: 0
+        allowMissingAssets: 0
+        injectParams: []
+        faceTrackingMeshes: []
+        faceTrackingBlendshapeSets: []
+        faceTrackingParameterBehaviors: []
+        visemeDampenMode: 0
+        visemeDampenAmount: 1
+        disableAvatarDescriptorEyeBoneRotation: 0
+        injectSpsDepthParam: 
+        injectSpsVelocityParam: 
+        allNonsyncedAreGlobal: 0
+        controller:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        menu:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        parameters:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        submenu: 
+        removePrefixes: []
+        addPrefix: 
+        useSecurityForToggle: 0
+--- !u!114 &7064292401145539458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5004033930422903349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1557.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 8459033678735999171
+  references:
+    version: 2
+    RefIds:
+    - rid: 8459033678735999171
+      type: {class: ApplyDuringUpload, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 0
+        action:
+          actions:
+          - rid: 8459033678735999172
+    - rid: 8459033678735999172
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 5004033930422903349}
+        mode: 1
+--- !u!1 &9036698658793201922 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3807866070917250662, guid: 53600464711a9024eb92718f4b0c5929,
+    type: 3}
+  m_PrefabInstance: {fileID: 5309901779357851492}
+  m_PrefabAsset: {fileID: 0}
