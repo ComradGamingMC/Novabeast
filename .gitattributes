@@ -1,5 +1,5 @@
 # Default text handling
-* text=auto
+* text=auto 
 # Unity Text Assets
 *.cs text eol=lf
 *.shader text eol=lf
@@ -102,3 +102,5 @@
 *.xlsx filter=lfs diff=lfs merge=lfs -text
 *.pptx filter=lfs diff=lfs merge=lfs -text
 Assets/SyncDances/Animations/Specialist.anim filter=lfs diff=lfs merge=lfs -text
+
+
